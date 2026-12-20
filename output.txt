@@ -1,0 +1,45 @@
+IRIS FLOWER CLASSIFICATION — MODEL OUTPUT
+CodeAlpha Data Science Internship
+
+DATASET
+Source: Scikit-learn built-in Iris dataset
+Dataset shape: 150 rows × 5 columns (4 measurements + target)
+Features: sepal length, sepal width, petal length, petal width
+Classes: setosa, versicolor, virginica
+Missing values: 0
+
+MODEL
+Algorithm: Random Forest Classifier
+Number of trees: 100
+Train/test split: 80% training, 20% testing
+Stratified split: Yes
+Random state: 42
+
+TEST SET EVALUATION
+Accuracy: 0.900 (90%)
+Correct predictions: 27 out of 30
+Incorrect predictions: 3 out of 30
+
+CONFUSION MATRIX
+Rows = actual class; columns = predicted class
+                 setosa  versicolor  virginica
+setosa               10           0          0
+versicolor            0           9          1
+virginica             0           2          8
+
+CLASSIFICATION REPORT
+              precision  recall  f1-score  support
+setosa             1.00    1.00      1.00       10
+versicolor         0.82    0.90      0.86       10
+virginica          0.89    0.80      0.84       10
+accuracy                             0.90       30
+macro avg          0.90    0.90      0.90       30
+weighted avg       0.90    0.90      0.90       30
+
+SAMPLE PREDICTION
+Input measurements: [5.1, 3.5, 1.4, 0.2]
+Predicted species: setosa
+
+REPRODUCIBILITY
+These results were reproduced using the notebook's stated dataset, stratified 80/20 split, RandomForestClassifier(n_estimators=100, random_state=42), and sample input.
+See Iris_Flower_Classification.ipynb for the full workflow and visualizations.
